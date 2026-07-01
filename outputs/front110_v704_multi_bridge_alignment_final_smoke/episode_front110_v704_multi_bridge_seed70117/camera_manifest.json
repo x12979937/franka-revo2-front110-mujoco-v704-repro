@@ -1,0 +1,10 @@
+{
+  "schema_version": "front110_bridge_v1",
+  "image_convention": {"rgb_dtype": "uint8", "depth_dtype": "float32", "depth_unit": "meter", "training_resolution": [256, 256], "demo_resolution": [1920, 1088]},
+  "cameras": [
+    {"name": "overview_front_left", "position_xyz": [1.22, -2.20, 1.50], "target_xyz": [0.0, 0.37, 0.82], "fovy_deg": 50.0},
+    {"name": "overview_front_far", "position_xyz": [0.0, -3.10, 1.55], "target_xyz": [0.0, 0.34, 0.80], "fovy_deg": 46.0},
+    {"name": "overview_high_arc", "position_xyz": [0.0, -1.55, 2.34], "target_xyz": [0.0, 0.34, 0.80], "fovy_deg": 62.0},
+    {"name": "overview_side_right", "position_xyz": [2.15, -0.45, 1.36], "target_xyz": [0.0, 0.36, 0.80], "fovy_deg": 52.0}
+  ]
+}

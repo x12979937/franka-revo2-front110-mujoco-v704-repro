@@ -1,0 +1,3 @@
+schema_version: front110_bridge_v1
+source_json: assets_manifest.json
+note: JSON is the machine-read canonical manifest; YAML mirrors it for humans.

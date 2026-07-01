@@ -1,0 +1,3 @@
+schema_version: front110_bridge_v1
+source_json: front110_task_distribution.json
+note: JSON is the machine-read canonical task distribution; YAML mirrors it for humans.

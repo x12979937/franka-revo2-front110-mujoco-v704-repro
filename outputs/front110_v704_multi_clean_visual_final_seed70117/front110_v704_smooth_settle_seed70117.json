@@ -1,0 +1,113 @@
+{
+  "seed": 70117,
+  "angles_deg": [
+    38.5,
+    56.7,
+    74.0,
+    88.0,
+    116.5,
+    143.0
+  ],
+  "release_order_tool_indices": [
+    5,
+    2,
+    4,
+    0,
+    1,
+    3
+  ],
+  "release_order_angles_deg": [
+    143.0,
+    74.0,
+    116.5,
+    38.5,
+    56.7,
+    88.0
+  ],
+  "intervals_s": [
+    0.35,
+    0.48,
+    0.43,
+    0.57,
+    0.39,
+    0.43
+  ],
+  "videos": {
+    "overview_front_left": "outputs/front110_v704_multi_clean_visual_final_seed70117/front110_v704_smooth_settle_seed70117_overview_front_left.mp4",
+    "overview_front_far": "outputs/front110_v704_multi_clean_visual_final_seed70117/front110_v704_smooth_settle_seed70117_overview_front_far.mp4",
+    "overview_high_arc": "outputs/front110_v704_multi_clean_visual_final_seed70117/front110_v704_smooth_settle_seed70117_overview_high_arc.mp4",
+    "overview_side_right": "outputs/front110_v704_multi_clean_visual_final_seed70117/front110_v704_smooth_settle_seed70117_overview_side_right.mp4"
+  },
+  "drops": [
+    {
+      "tool_index": 5,
+      "angle_deg": 143.0,
+      "yaw_deg": -6.2,
+      "success": true,
+      "best_strict": 247,
+      "bad_functional_contact": false,
+      "min_z": 1.053,
+      "final_vz": -0.676,
+      "hidden": true
+    },
+    {
+      "tool_index": 2,
+      "angle_deg": 74.0,
+      "yaw_deg": -3.5,
+      "success": true,
+      "best_strict": 308,
+      "bad_functional_contact": false,
+      "min_z": 1.019,
+      "final_vz": -0.66,
+      "hidden": true
+    },
+    {
+      "tool_index": 4,
+      "angle_deg": 116.5,
+      "yaw_deg": -6.3,
+      "success": true,
+      "best_strict": 312,
+      "bad_functional_contact": false,
+      "min_z": 1.03,
+      "final_vz": -0.877,
+      "hidden": true
+    },
+    {
+      "tool_index": 0,
+      "angle_deg": 38.5,
+      "yaw_deg": -3.6,
+      "success": true,
+      "best_strict": 313,
+      "bad_functional_contact": false,
+      "min_z": 1.033,
+      "final_vz": -0.832,
+      "hidden": true
+    },
+    {
+      "tool_index": 1,
+      "angle_deg": 56.7,
+      "yaw_deg": 7.7,
+      "success": true,
+      "best_strict": 310,
+      "bad_functional_contact": false,
+      "min_z": 1.025,
+      "final_vz": -1.022,
+      "hidden": true
+    },
+    {
+      "tool_index": 3,
+      "angle_deg": 88.0,
+      "yaw_deg": -0.8,
+      "success": true,
+      "best_strict": 248,
+      "bad_functional_contact": false,
+      "min_z": 1.045,
+      "final_vz": -0.726,
+      "hidden": true
+    }
+  ],
+  "passed": 6,
+  "total": 6,
+  "controller": "frozen/stage4e_front110_v700_grid0p5_patch.py",
+  "scene_xml": "outputs/front110_v704_multi_clean_visual_final_seed70117/front110_v704_smooth_settle_scene.xml"
+}

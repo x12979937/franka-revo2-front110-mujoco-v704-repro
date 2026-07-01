@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+MUJOCO_LOG.TXT
+outputs/tmp*/
+outputs/*debug*/
+outputs/*scan*/
+.DS_Store

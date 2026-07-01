@@ -1,0 +1,32 @@
+{
+  "schema_version": "front110_bridge_v1",
+  "world_frame": "+Z_up_right_handed",
+  "quaternion_order": "xyzw",
+  "robot": {
+    "name": "franka_fr3_revo2_right",
+    "mujoco_model": "assets/full_robot_urdf_mirror/franka_brainco_revo2_right_converted_mjcf.xml",
+    "isaacgym_model_expected": "FR3 + Revo2 converted asset with matching joint order and limits",
+    "fr3_joint_order": ["fr3_joint1", "fr3_joint2", "fr3_joint3", "fr3_joint4", "fr3_joint5", "fr3_joint6", "fr3_joint7"],
+    "fr3_joint_vel_limit_rad_s": [2.62, 2.62, 2.62, 2.62, 5.26, 4.18, 5.26],
+    "revo2_active_joint_order": ["thumb_flex", "thumb_aux", "index", "middle", "ring", "pinky"],
+    "revo2_active_joint_vel_limit_rad_s": [2.53, 2.62, 2.27, 2.27, 2.27, 2.27]
+  },
+  "tool": {
+    "semantic_type": "falling_tool_rod",
+    "diameter_m": 0.03,
+    "radius_m": 0.015,
+    "length_m": 0.33,
+    "mass_kg": 0.125,
+    "inertia_diag_kg_m2": [0.00115, 0.00115, 0.000035],
+    "handle_positive_region": {"fromto_local_m": [0, 0, -0.11, 0, 0, 0.0], "color_rgba": [0.05, 0.75, 0.25, 1.0], "friction": [2.80, 0.080, 0.008]},
+    "functional_negative_region": {"fromto_local_m": [0, 0, 0.0, 0, 0, 0.22], "color_rgba": [0.70, 0.05, 0.04, 1.0], "friction": [0.55, 0.010, 0.001]}
+  },
+  "environment": {
+    "gravity_m_s2": [0, 0, -9.81],
+    "floor_height_m": 0.0,
+    "floor_friction": [0.8, 0.01, 0.001],
+    "tool_release_radius_m": 0.50,
+    "tool_release_height_m": 1.15,
+    "catch_height_nominal_m": 0.875
+  }
+}

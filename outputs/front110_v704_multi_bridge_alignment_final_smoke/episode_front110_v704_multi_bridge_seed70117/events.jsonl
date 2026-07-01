@@ -1,0 +1,37 @@
+{"t": 0.0, "event": "episode_start", "order": [5, 2, 4, 0, 1, 3], "angles_deg": [40.62, 61.58, 77.66, 79.74, 112.02, 140.32]}
+{"t": 0.44800000000000034, "event": "tool_selected", "tool_id": 5, "angle_deg": 140.32}
+{"t": 1.8980000000000015, "event": "tool_release", "tool_id": 5, "angle_deg": 140.32}
+{"t": 2.037999999999997, "event": "strict_contact_start", "tool_id": 5}
+{"t": 2.6679999999999278, "event": "catch_success", "tool_id": 5, "best_strict": 314, "final_vz": -0.3697, "min_z": 1.054}
+{"t": 2.6679999999999278, "event": "discard_start", "tool_id": 5}
+{"t": 3.227999999999866, "event": "discard_complete", "tool_id": 5}
+{"t": 3.5619999999998293, "event": "tool_selected", "tool_id": 2, "angle_deg": 77.66}
+{"t": 5.01199999999967, "event": "tool_release", "tool_id": 2, "angle_deg": 77.66}
+{"t": 5.173999999999652, "event": "strict_contact_start", "tool_id": 2}
+{"t": 5.781999999999585, "event": "catch_success", "tool_id": 2, "best_strict": 237, "final_vz": -0.8598, "min_z": 1.0319}
+{"t": 5.781999999999585, "event": "discard_start", "tool_id": 2}
+{"t": 6.341999999999524, "event": "discard_complete", "tool_id": 2}
+{"t": 6.6419999999994905, "event": "tool_selected", "tool_id": 4, "angle_deg": 112.02}
+{"t": 8.091999999999372, "event": "tool_release", "tool_id": 4, "angle_deg": 112.02}
+{"t": 8.243999999999422, "event": "strict_contact_start", "tool_id": 4}
+{"t": 8.861999999999629, "event": "catch_success", "tool_id": 4, "best_strict": 309, "final_vz": -0.548, "min_z": 1.0312}
+{"t": 8.861999999999629, "event": "discard_start", "tool_id": 4}
+{"t": 9.421999999999816, "event": "discard_complete", "tool_id": 4}
+{"t": 9.813999999999947, "event": "tool_selected", "tool_id": 0, "angle_deg": 40.62}
+{"t": 11.264000000000431, "event": "tool_release", "tool_id": 0, "angle_deg": 40.62}
+{"t": 11.41000000000048, "event": "strict_contact_start", "tool_id": 0}
+{"t": 12.034000000000688, "event": "catch_success", "tool_id": 0, "best_strict": 256, "final_vz": -1.0341, "min_z": 1.0362}
+{"t": 12.034000000000688, "event": "discard_start", "tool_id": 0}
+{"t": 12.594000000000875, "event": "discard_complete", "tool_id": 0}
+{"t": 12.866000000000966, "event": "tool_selected", "tool_id": 1, "angle_deg": 61.58}
+{"t": 14.31600000000145, "event": "tool_release", "tool_id": 1, "angle_deg": 61.58}
+{"t": 14.474000000001503, "event": "strict_contact_start", "tool_id": 1}
+{"t": 15.086000000001707, "event": "catch_success", "tool_id": 1, "best_strict": 195, "final_vz": -0.4799, "min_z": 1.0405}
+{"t": 15.086000000001707, "event": "discard_start", "tool_id": 1}
+{"t": 15.646000000001894, "event": "discard_complete", "tool_id": 1}
+{"t": 15.946000000001995, "event": "tool_selected", "tool_id": 3, "angle_deg": 79.74}
+{"t": 17.396000000001237, "event": "tool_release", "tool_id": 3, "angle_deg": 79.74}
+{"t": 17.562000000001145, "event": "strict_contact_start", "tool_id": 3}
+{"t": 18.16600000000081, "event": "catch_success", "tool_id": 3, "best_strict": 226, "final_vz": -0.5041, "min_z": 1.0371}
+{"t": 18.16600000000081, "event": "discard_start", "tool_id": 3}
+{"t": 18.7260000000005, "event": "discard_complete", "tool_id": 3}

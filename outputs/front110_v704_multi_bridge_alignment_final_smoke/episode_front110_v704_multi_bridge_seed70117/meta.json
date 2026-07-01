@@ -1,0 +1,115 @@
+{
+  "schema_version": "front110_bridge_v1",
+  "simulator": "mujoco",
+  "controller": "frozen/stage4e_front110_v700_grid0p5_patch.py via v704 multi-tool wrapper",
+  "scene_xml": "outputs/front110_v704_multi_bridge_alignment_final_smoke/front110_v704_multi_bridge_scene_seed70117.xml",
+  "angles_deg": [
+    40.62,
+    61.58,
+    77.66,
+    79.74,
+    112.02,
+    140.32
+  ],
+  "yaws_deg": [
+    -3.59,
+    7.69,
+    -3.51,
+    -0.75,
+    -6.32,
+    -6.23
+  ],
+  "release_order_tool_indices": [
+    5,
+    2,
+    4,
+    0,
+    1,
+    3
+  ],
+  "release_order_angles_deg": [
+    140.32,
+    77.66,
+    112.02,
+    40.62,
+    61.58,
+    79.74
+  ],
+  "intervals_s": [
+    0.248,
+    0.335,
+    0.301,
+    0.393,
+    0.273,
+    0.3
+  ],
+  "common_action": "7 FR3 joint targets + 6 Revo2 active joint targets; larger hand values close",
+  "summary": {
+    "passed": 6,
+    "total": 6,
+    "drops": [
+      {
+        "tool_index": 5,
+        "angle_deg": 140.32,
+        "success": true,
+        "best_strict": 314,
+        "bad_functional_contact": false,
+        "min_z": 1.054,
+        "final_vz": -0.3697
+      },
+      {
+        "tool_index": 2,
+        "angle_deg": 77.66,
+        "success": true,
+        "best_strict": 237,
+        "bad_functional_contact": false,
+        "min_z": 1.0319,
+        "final_vz": -0.8598
+      },
+      {
+        "tool_index": 4,
+        "angle_deg": 112.02,
+        "success": true,
+        "best_strict": 309,
+        "bad_functional_contact": false,
+        "min_z": 1.0312,
+        "final_vz": -0.548
+      },
+      {
+        "tool_index": 0,
+        "angle_deg": 40.62,
+        "success": true,
+        "best_strict": 256,
+        "bad_functional_contact": false,
+        "min_z": 1.0362,
+        "final_vz": -1.0341
+      },
+      {
+        "tool_index": 1,
+        "angle_deg": 61.58,
+        "success": true,
+        "best_strict": 195,
+        "bad_functional_contact": false,
+        "min_z": 1.0405,
+        "final_vz": -0.4799
+      },
+      {
+        "tool_index": 3,
+        "angle_deg": 79.74,
+        "success": true,
+        "best_strict": 226,
+        "bad_functional_contact": false,
+        "min_z": 1.0371,
+        "final_vz": -0.5041
+      }
+    ],
+    "release_order_angles_deg": [
+      140.32,
+      77.66,
+      112.02,
+      40.62,
+      61.58,
+      79.74
+    ]
+  }
+}

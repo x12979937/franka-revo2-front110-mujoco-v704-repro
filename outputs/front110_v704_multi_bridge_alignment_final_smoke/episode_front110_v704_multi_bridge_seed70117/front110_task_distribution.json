@@ -1,0 +1,21 @@
+{
+  "schema_version": "front110_bridge_v1",
+  "task_name": "front110_random_falling_tool_grasp",
+  "angle_range_deg": [35.0, 145.0],
+  "front_sector_width_deg": 110.0,
+  "release_radius_m": 0.50,
+  "release_height_m": 1.15,
+  "yaw_noise_deg": [-10.0, 10.0],
+  "xy_noise_m": [0.0, 0.0],
+  "num_tools_default": 6,
+  "release_order": "random_without_replacement_episode_fixed",
+  "release_timing_s": {"current_v704_demo_intervals": [0.28, 0.58], "single_tool_release_time": 0.35},
+  "episode": {"max_seconds_per_drop": 1.12, "prep_seconds": 0.65, "settle_seconds": 0.45, "discard_seconds": 0.56},
+  "success": {
+    "strict_opposed_fingertip_contact_min_frames": 10,
+    "bad_functional_contact_allowed": false,
+    "min_tool_z_m": 0.30,
+    "max_abs_final_vz_m_s": 1.2,
+    "notes": "No sticky latch, no fake grasp, no post-latch object damping. Success requires thumb + index/middle contacts on positive handle region."
+  }
+}
